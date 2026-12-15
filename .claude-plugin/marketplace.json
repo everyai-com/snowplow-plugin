@@ -1,0 +1,14 @@
+{
+  "name": "snowplow",
+  "description": "SnowPlow: Plan snow removal.",
+  "owner": {
+    "name": "Magicteams AI"
+  },
+  "plugins": [
+    {
+      "name": "snowplow",
+      "source": "./",
+      "description": "Plan snow removal: estimate visit price, contract vs per-push, compare providers, plan trigger depth, draft service request."
+    }
+  ]
+}

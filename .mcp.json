@@ -1,0 +1,8 @@
+{
+  "mcpServers": {
+    "snowplow": {
+      "type": "http",
+      "url": "https://snow-plow.magicteams.ai/mcp"
+    }
+  }
+}

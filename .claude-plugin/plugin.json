@@ -1,0 +1,32 @@
+{
+  "name": "snowplow",
+  "version": "1.0.0",
+  "description": "Plan snow removal: estimate visit price, contract vs per-push, compare providers, plan trigger depth, draft service request.",
+  "author": {
+    "name": "Magicteams AI"
+  },
+  "homepage": "https://snow-plow.magicteams.ai/",
+  "repository": "https://github.com/everyai-com/snowplow-plugin",
+  "license": "MIT",
+  "keywords": [
+    "compare",
+    "contract",
+    "depth",
+    "draft",
+    "estimate",
+    "per-push",
+    "plan",
+    "price",
+    "providers",
+    "request",
+    "service",
+    "trigger",
+    "mcp"
+  ],
+  "icon": ".claude-plugin/icon.png",
+  "displayName": "SnowPlow",
+  "documentationUrl": "https://snow-plow.magicteams.ai/",
+  "supportUrl": "https://snow-plow.magicteams.ai/support",
+  "privacyPolicyUrl": "https://snow-plow.magicteams.ai/privacy",
+  "termsOfServiceUrl": "https://snow-plow.magicteams.ai/terms"
+}
