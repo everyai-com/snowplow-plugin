@@ -4,14 +4,8 @@ Plan snow removal. A Claude plugin by Magicteams AI that connects the SnowPlow M
 
 Tools: Estimate visit price, Contract vs per-push, Compare providers, Plan trigger depth, Draft service request.
 
-- Website: https://snow-plow.magicteams.ai/
-- Privacy: https://snow-plow.magicteams.ai/privacy
-- Terms: https://snow-plow.magicteams.ai/terms
-- Support: https://snow-plow.magicteams.ai/support
+The website, privacy policy, terms and support page are listed in this plugin's manifest.
 
-Install in Claude Code:
+## Install in Claude Code
 
-```
-/plugin marketplace add everyai-com/snowplow-plugin
-/plugin install snowplow@snowplow
-```
+Add this repository as a plugin marketplace in Claude Code, then install the plugin from it.

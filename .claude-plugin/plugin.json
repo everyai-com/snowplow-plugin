@@ -1,6 +1,6 @@
 {
   "name": "snowplow",
-  "version": "1.0.0",
+  "version": "1.0.1",
   "description": "Plan snow removal: estimate visit price, contract vs per-push, compare providers, plan trigger depth, draft service request.",
   "author": {
     "name": "Magicteams AI"
